@@ -3,80 +3,110 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>お問い合わせ｜津久見特定地域づくり事業協同組合</title>
+  <title>お問い合わせ｜ジョブサポートつくみ協同組合</title>
   <link rel="stylesheet" href="wire.css" />
 </head>
 <body>
 <header class="site-header">
   <div class="header-inner container">
     <div class="brand">
-      <div class="logo">津久見特定地域づくり事業協同組合</div>
-      <div class="tagline">ワイヤーフレーム（仮）</div>
+      <div class="logo">ジョブサポートつくみ協同組合</div>
+      <div class="tagline">ワイヤーフレーム 2026.07 版</div>
     </div>
     <nav class="nav" aria-label="グローバルナビ">
-      <a href="index.html">トップ</a><a href="about.html">組合について</a><a href="project.html">プロジェクト概要</a>
-      <a href="support.html">サポート・助成</a><a href="members.html">参加企業</a><a href="recruit.html">募集・応募</a>
-      <a href="media.html">メディア</a><a href="partners.html">パートナー</a><a href="news.html">お知らせ</a>
-      <a href="contact.html">お問い合わせ</a><a href="legal.html">規約</a>
+      <a href="index.html">トップ</a>
+      <a href="about.html">組合について</a>
+      <a href="project.html">事業概要</a>
+      <a href="support.html">サポート・助成</a>
+      <a href="members.html">参加企業</a>
+      <a href="recruit.html">募集・応募</a>
+      <a href="media.html">活動レポート</a>
+      <a href="news.html">お知らせ</a>
+      <a href="partners.html">パートナー</a>
+      <a href="contact.html">お問い合わせ</a>
+      <a href="legal.html">規約</a>
+      <a href="sitemap.html">【WF】構成・優先度</a>
     </nav>
   </div>
 </header>
-
 <main class="container">
   <div class="page-title">
     <h1>お問い合わせ</h1>
-    <div class="meta">目的：相談窓口の明確化（担当者含む）</div>
+    <div class="meta"><span class="prio prio-1">公開優先度 P1｜最優先</span><br>目的：相談窓口の明確化</div>
   </div>
   <div class="breadcrumb">Home / お問い合わせ</div>
 
   <section class="grid two">
     <div class="card">
       <h2 class="section-title">連絡先</h2>
-      <div class="placeholder">~~ 電話： / メール： / 受付時間： ~~</div>
-      <div class="placeholder" style="margin-top:10px;">~~ 担当：戸田さん（役職/部署） ~~</div>
-      <div class="placeholder ph-map" style="margin-top:10px;">~~ Google Map枠（事務局） ~~</div>
+      <table class="table">
+        <tr><th>電話 / FAX</th><td><a href="tel:0972775771"><strong>0972-77-5771</strong></a></td></tr>
+        <tr><th>携帯（事務局長）</th><td><a href="tel:09081757371">090-8175-7371</a></td></tr>
+        <tr><th>担当</th><td>事務局長 戸田 隆邦</td></tr>
+        <tr><th>受付時間</th><td>平日 9:00〜17:00</td></tr>
+        <tr><th>所在地</th><td>〒879-2412<br>大分県津久見市高洲町８番１０号</td></tr>
+        <tr><th>メール</th><td><a href="mailto:info@js-tsukumi.jp">info@js-tsukumi.jp</a></td></tr>
+      </table>
+      <div class="placeholder ph-map" style="margin-top:12px;">~~ Google Map：大分県津久見市高洲町８番１０号 ~~</div>
     </div>
 
     <div class="card">
       <h2 class="section-title">お問い合わせフォーム</h2>
+      <div class="wf-note" style="margin-bottom:10px;">
+        <strong>【実装メモ】</strong> <strong>form.run</strong> にて実装済み。送信先：info@js-tsukumi.jp<br>
+        送信後は<strong>サンクスページ（thanks.html）</strong>へ遷移し、5秒後にTOPへ自動で戻ります。<br>
+        ※応募目的の方は <a href="recruit.html">募集・応募ページ</a> のフォームへ誘導する想定（項目は共通）。
+      </div>
       <form class="form">
         <div class="field">
           <label for="kind">種別</label>
           <select id="kind">
-            <option>~~ 選択：求職者の相談 ~~</option>
-            <option>~~ 選択：参加企業の相談 ~~</option>
-            <option>~~ 選択：取材・連携 ~~</option>
-            <option>~~ 選択：その他 ~~</option>
+            <option>求職者の相談</option>
+            <option>参加企業の相談（加盟について）</option>
+            <option>取材・連携</option>
+            <option>その他</option>
           </select>
         </div>
         <div class="field">
           <label for="cname">氏名 / 会社名</label>
-          <input id="cname" type="text" placeholder="~~ 例：山田 太郎 / 株式会社○○ ~~">
+          <input id="cname" type="text" placeholder="例：山田 太郎 / 株式会社○○">
         </div>
         <div class="field">
-          <label for="cmail">メール</label>
-          <input id="cmail" type="email" placeholder="~~ 例：sample@example.com ~~">
+          <label for="ctel">電話番号</label>
+          <input id="ctel" type="tel" placeholder="例：090-xxxx-xxxx">
         </div>
         <div class="field">
-          <label for="cmsg">内容</label>
-          <textarea id="cmsg" rows="6" placeholder="~~ お問い合わせ内容 ~~"></textarea>
+          <label for="cmail">メールアドレス</label>
+          <input id="cmail" type="email" placeholder="例：sample@example.com">
         </div>
-        <button type="button">~~ 送信ボタン枠（実装は後） ~~</button>
-        <p class="small">~~ 個人情報の取り扱いに関する注記枠 ~~</p>
+        <div class="field">
+          <label for="cmsg">お問い合わせ内容</label>
+          <textarea id="cmsg" rows="6" placeholder="ご質問・ご相談内容をご記入ください"></textarea>
+        </div>
+        <div class="field">
+          <label><input type="checkbox" style="width:auto;"> <a href="legal.html#privacy">プライバシーポリシー</a>に同意します <span style="color:#c62828;">*</span></label>
+        </div>
+        <button type="button">送信する</button>
+        <p class="small">送信いただいた情報は、ご連絡・ご相談対応にのみ利用します。</p>
       </form>
     </div>
   </section>
 </main>
-
 <footer class="site-footer">
   <div class="footer-inner container">
-    <div class="small">~~ 連絡先 ~~</div>
+    <div class="footer-info">
+      <strong>ジョブサポートつくみ協同組合</strong><br>
+      〒879-2412 大分県津久見市高洲町８番１０号<br>
+      TEL / FAX：<a href="tel:0972775771">0972-77-5771</a>　　携帯：<a href="tel:09081757371">090-8175-7371</a><br>
+      メール：<a href="mailto:info@js-tsukumi.jp">info@js-tsukumi.jp</a><br>
+      事務局長：戸田 隆邦　　受付時間：平日 9:00〜17:00
+    </div>
     <div class="footer-links">
       <a href="contact.html">お問い合わせ</a>
       <a href="legal.html">利用規約</a>
       <a href="legal.html#privacy">プライバシーポリシー</a>
     </div>
-    <div class="small">© ~~ 組合名 ~~</div>
+    <div class="small">© 2026 ジョブサポートつくみ協同組合</div>
   </div>
 </footer>
 </body>
